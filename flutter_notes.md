@@ -17,5 +17,6 @@ for haxm
 C:\Users\username\AppData\Local\Android\Sdk\Extras\extras\intel\intelhaxm-android.exe 
 Pencere Özelliklerini Aç ve Kapat üzerine tıklayın. Bir pencere açılır.
 Hyper-V seçeneğinin işaretini kaldırın ve sisteminizi yeniden başlatın. 
+BIOS'tan VTF aktif et
 
 
