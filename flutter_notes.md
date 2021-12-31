@@ -12,4 +12,6 @@ flutter emulators
 
 flutter emulators --launch emulator_name
 
+C:\Users\username\AppData\Local\Android\Sdk\Extras\extras\intel\intelhaxm-android.exe 
+
 
